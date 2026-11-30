@@ -131,14 +131,14 @@ Results and limitations are recorded in the
 <!-- upstream:start -->
 ### Upstream
 
+- `neurin-ocha/coverlyric` [feat(tall): glow, rainbow and shake for the upright disc, following the part's sound](https://github.com/neurin-ocha/coverlyric/pull/87) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [fix(render): say the lines it would show wrong before a render starts](https://github.com/neurin-ocha/coverlyric/pull/86) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(auto): seed the sampler so a song transcribes the same every run](https://github.com/neurin-ocha/coverlyric/pull/84) <sub>merged</sub>
 - `neurin-ocha/playback-capture` [fix: ask for the folder when the one to save in is missing](https://github.com/neurin-ocha/playback-capture/pull/4) <sub>merged</sub>
 - `neurin-ocha/playback-capture` [feat: ask where to save on a double-click, drop the numbered pick](https://github.com/neurin-ocha/playback-capture/pull/3) <sub>merged</sub>
 - `neurin-ocha/playback-capture` [docs: make the Korean README the default, English in README.en.md](https://github.com/neurin-ocha/playback-capture/pull/2) <sub>merged</sub>
 - `neurin-ocha/playback-capture` [fix: write UTF-8 when output is piped or redirected](https://github.com/neurin-ocha/playback-capture/pull/1) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [chore(release): 0.2.0](https://github.com/neurin-ocha/coverlyric/pull/83) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [perf(tall): cheap disc rotation and boxed layers in quick Shorts](https://github.com/neurin-ocha/coverlyric/pull/82) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(render): interlude bars in the lyric panel while nobody sings](https://github.com/neurin-ocha/coverlyric/pull/81) <sub>merged</sub>
 <!-- upstream:end -->
 
 </details>
