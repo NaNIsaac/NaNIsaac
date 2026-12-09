@@ -125,20 +125,20 @@ Results and limitations are recorded in the
 - `NaNIsaac-Research/TraTT` [docs(poster): i-QMS merged formation section and an overshoot section](https://github.com/NaNIsaac-Research/TraTT/pull/46) <sub>merged</sub>
 - `NaNIsaac-Research/TraTT` [docs(poster): i-QMS rocking curve at L = 296 um and a 4:3 depth-time map](https://github.com/NaNIsaac-Research/TraTT/pull/44) <sub>merged</sub>
 - `NaNIsaac-Research/TraTT` [docs(poster): physical notation, one sign convention, v4 story and a plain layout](https://github.com/NaNIsaac-Research/TraTT/pull/43) <sub>merged</sub>
-- `NaNIsaac-Research/TraTT` [fix: README figures on an opaque white background](https://github.com/NaNIsaac-Research/TraTT/pull/42) <sub>merged</sub>
+- `NaNIsaac-Research/TraTT` [explore: two-beam TT as a two-level problem, and the leading correction to the formation law (Entries 93-94)](https://github.com/NaNIsaac-Research/TraTT/pull/49) <sub>open</sub>
 <!-- research:end -->
 
 <!-- upstream:start -->
 ### Upstream
 
+- `neurin-ocha/coverlyric` [feat(tall): the upright disc look's glow shape, loop ease, part-scaled shake, corners, lettered title, artist font and scrim](https://github.com/neurin-ocha/coverlyric/pull/94) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [feat(page): a folded 고급 group for the keys only the command line set; the Short's hook text under the bands](https://github.com/neurin-ocha/coverlyric/pull/93) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [feat(tools): frame check against another commit and a frame timer; fix the player's still CD (#90)](https://github.com/neurin-ocha/coverlyric/pull/91) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [chore(release): 0.3.0](https://github.com/neurin-ocha/coverlyric/pull/89) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(render): ridges and brush interlude looks, held and end title card, quick band](https://github.com/neurin-ocha/coverlyric/pull/88) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(tall): glow, rainbow and shake for the upright disc, following the part's sound](https://github.com/neurin-ocha/coverlyric/pull/87) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(render): say the lines it would show wrong before a render starts](https://github.com/neurin-ocha/coverlyric/pull/86) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(auto): seed the sampler so a song transcribes the same every run](https://github.com/neurin-ocha/coverlyric/pull/84) <sub>merged</sub>
-- `neurin-ocha/playback-capture` [fix: ask for the folder when the one to save in is missing](https://github.com/neurin-ocha/playback-capture/pull/4) <sub>merged</sub>
-- `neurin-ocha/playback-capture` [feat: ask where to save on a double-click, drop the numbered pick](https://github.com/neurin-ocha/playback-capture/pull/3) <sub>merged</sub>
-- `neurin-ocha/playback-capture` [docs: make the Korean README the default, English in README.en.md](https://github.com/neurin-ocha/playback-capture/pull/2) <sub>merged</sub>
 <!-- upstream:end -->
 
 </details>
