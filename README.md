@@ -131,14 +131,14 @@ Results and limitations are recorded in the
 <!-- upstream:start -->
 ### Upstream
 
+- `neurin-ocha/coverlyric` [feat(check): set line starts from one alignment, scored the same from any start](https://github.com/neurin-ocha/coverlyric/pull/101) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [fix(jobs): a looped Short's lrc from the same cues as its srt](https://github.com/neurin-ocha/coverlyric/pull/100) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [feat(check): line starts against one alignment of all lines at once](https://github.com/neurin-ocha/coverlyric/pull/99) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [feat(tall): letter lines in place at their first sound, a loop Short's lines going round, and the clean line change](https://github.com/neurin-ocha/coverlyric/pull/96) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(tall): the upright disc look's glow shape, loop ease, part-scaled shake, corners, lettered title, artist font and scrim](https://github.com/neurin-ocha/coverlyric/pull/94) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(page): a folded 고급 group for the keys only the command line set; the Short's hook text under the bands](https://github.com/neurin-ocha/coverlyric/pull/93) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(tools): frame check against another commit and a frame timer; fix the player's still CD (#90)](https://github.com/neurin-ocha/coverlyric/pull/91) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [chore(release): 0.3.0](https://github.com/neurin-ocha/coverlyric/pull/89) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(render): ridges and brush interlude looks, held and end title card, quick band](https://github.com/neurin-ocha/coverlyric/pull/88) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(tall): glow, rainbow and shake for the upright disc, following the part's sound](https://github.com/neurin-ocha/coverlyric/pull/87) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [fix(render): say the lines it would show wrong before a render starts](https://github.com/neurin-ocha/coverlyric/pull/86) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [fix(auto): seed the sampler so a song transcribes the same every run](https://github.com/neurin-ocha/coverlyric/pull/84) <sub>merged</sub>
 <!-- upstream:end -->
 
 </details>
