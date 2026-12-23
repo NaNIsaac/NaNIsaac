@@ -131,14 +131,14 @@ Results and limitations are recorded in the
 <!-- upstream:start -->
 ### Upstream
 
+- `neurin-ocha/coverlyric` [feat(render): 16:9 line fill by letter, word or band](https://github.com/neurin-ocha/coverlyric/pull/107) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix: warn on unknown style keys, add align --stem, drop unused TONES and INKS](https://github.com/neurin-ocha/coverlyric/pull/106) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(look): ahead_dim draws the lines still to come dimmer](https://github.com/neurin-ocha/coverlyric/pull/105) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [fix(tall): light the English part of a word joined to Hangul whole](https://github.com/neurin-ocha/coverlyric/pull/103) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(check): set line starts from one alignment, scored the same from any start](https://github.com/neurin-ocha/coverlyric/pull/101) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(jobs): a looped Short's lrc from the same cues as its srt](https://github.com/neurin-ocha/coverlyric/pull/100) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(check): line starts against one alignment of all lines at once](https://github.com/neurin-ocha/coverlyric/pull/99) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(tall): letter lines in place at their first sound, a loop Short's lines going round, and the clean line change](https://github.com/neurin-ocha/coverlyric/pull/96) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(tall): the upright disc look's glow shape, loop ease, part-scaled shake, corners, lettered title, artist font and scrim](https://github.com/neurin-ocha/coverlyric/pull/94) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(page): a folded 고급 group for the keys only the command line set; the Short's hook text under the bands](https://github.com/neurin-ocha/coverlyric/pull/93) <sub>merged</sub>
 <!-- upstream:end -->
 
 </details>
