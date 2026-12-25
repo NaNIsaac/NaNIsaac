@@ -131,6 +131,7 @@ Results and limitations are recorded in the
 <!-- upstream:start -->
 ### Upstream
 
+- `neurin-ocha/coverlyric` [feat(render): 16:9 opening and outro options](https://github.com/neurin-ocha/coverlyric/pull/112) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(render): 16:9 title card in its own colours and top lettering](https://github.com/neurin-ocha/coverlyric/pull/111) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(frames): encode the rendered cases on one x264 thread](https://github.com/neurin-ocha/coverlyric/pull/110) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(render): place 16:9 lines by their letter times (letter_lead)](https://github.com/neurin-ocha/coverlyric/pull/109) <sub>merged</sub>
@@ -138,7 +139,6 @@ Results and limitations are recorded in the
 - `neurin-ocha/coverlyric` [fix: warn on unknown style keys, add align --stem, drop unused TONES and INKS](https://github.com/neurin-ocha/coverlyric/pull/106) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(look): ahead_dim draws the lines still to come dimmer](https://github.com/neurin-ocha/coverlyric/pull/105) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(tall): light the English part of a word joined to Hangul whole](https://github.com/neurin-ocha/coverlyric/pull/103) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(check): set line starts from one alignment, scored the same from any start](https://github.com/neurin-ocha/coverlyric/pull/101) <sub>merged</sub>
 <!-- upstream:end -->
 
 </details>
