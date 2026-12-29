@@ -131,14 +131,14 @@ Results and limitations are recorded in the
 <!-- upstream:start -->
 ### Upstream
 
+- `neurin-ocha/trans_sub` [feat: add --auth-port and --no-browser for logging in over ssh](https://github.com/neurin-ocha/trans_sub/pull/13) <sub>merged</sub>
+- `neurin-ocha/coverlyric` [feat: carry a song's line times over to a new recording (retake)](https://github.com/neurin-ocha/coverlyric/pull/116) <sub>merged</sub>
+- `neurin-ocha/trans_sub` [docs: add the YouTube privacy policy and fix the upload quota](https://github.com/neurin-ocha/trans_sub/pull/12) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix(page): one exit code in a failed render's line](https://github.com/neurin-ocha/coverlyric/pull/115) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [fix: letter times follow their line on the page, a failing ffmpeg is not blamed on the song](https://github.com/neurin-ocha/coverlyric/pull/114) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(render): disc effects on the 16:9 case look](https://github.com/neurin-ocha/coverlyric/pull/113) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(render): 16:9 opening and outro options](https://github.com/neurin-ocha/coverlyric/pull/112) <sub>merged</sub>
 - `neurin-ocha/coverlyric` [feat(render): 16:9 title card in its own colours and top lettering](https://github.com/neurin-ocha/coverlyric/pull/111) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [fix(frames): encode the rendered cases on one x264 thread](https://github.com/neurin-ocha/coverlyric/pull/110) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(render): place 16:9 lines by their letter times (letter_lead)](https://github.com/neurin-ocha/coverlyric/pull/109) <sub>merged</sub>
-- `neurin-ocha/coverlyric` [feat(render): 16:9 line fill by letter, word or band](https://github.com/neurin-ocha/coverlyric/pull/107) <sub>merged</sub>
 <!-- upstream:end -->
 
 </details>
