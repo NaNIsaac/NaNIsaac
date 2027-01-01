@@ -92,8 +92,7 @@ processing, primarily in Python (NumPy, JAX and PyTorch).
 - **[hanfix](https://github.com/NaNIsaac/hanfix)** repairs terminal commands
   entered with the Korean keyboard layout.
 
-[Technical notes](https://nanisaac.github.io/docs/) ·
-[Repository index](REPOSITORIES.md)
+[Technical notes](https://nanisaac.github.io/docs/)
 
 ## Evidence and reproducibility
 
