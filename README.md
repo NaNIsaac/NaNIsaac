@@ -125,7 +125,7 @@ Results and limitations are recorded in the
 - `NaNIsaac-Research/ReflectoLearn` [docs(refine): the 2theta offset bound is a per-instrument setting](https://github.com/NaNIsaac-Research/ReflectoLearn/pull/73) <sub>merged</sub>
 - `NaNIsaac-Research/ReflectoLearn` [feat(refine): per-point count scale for stitched curves in the Poisson loss](https://github.com/NaNIsaac-Research/ReflectoLearn/pull/70) <sub>merged</sub>
 - `NaNIsaac-Research/ReflectoLearn` [feat(refine): fit the 2theta offset in the last stage and the two-term resolution by default](https://github.com/NaNIsaac-Research/ReflectoLearn/pull/68) <sub>merged</sub>
-- `NaNIsaac-Research/TraTT` [docs(poster): i-QMS final, editable PowerPoint copy, review fixes and A-C overshoot traces](https://github.com/NaNIsaac-Research/TraTT/pull/47) <sub>merged</sub>
+- `NaNIsaac-Research/ReflectoLearn` [docs(repeatability): error bars of an XRR fit tested on 600 measured scans](https://github.com/NaNIsaac-Research/ReflectoLearn/pull/77) <sub>open</sub>
 <!-- research:end -->
 
 <!-- upstream:start -->
